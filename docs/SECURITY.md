@@ -1,0 +1,11 @@
+# Before public launch
+- Verify Supabase JWTs on every private endpoint.
+- Enforce per-user ownership for projects and storage objects.
+- Validate media with ffprobe, not filename extension alone.
+- Add upload size, duration, concurrency and rate limits.
+- Run FFmpeg and ASR in isolated background workers with timeouts.
+- Delete temporary uploads and exports on a defined retention schedule.
+- Keep API keys on the server only.
+- Verify payment webhook signatures.
+- Add privacy notice, consent, audit logs and account deletion.
+- Do not deploy this development server directly as a public multi-user SaaS.
